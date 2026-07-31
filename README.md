@@ -21,9 +21,9 @@ A REST API to manage personal expenses built with FastAPI and Python.
    source venv/bin/activate  # On Windows use: venv\Scripts\activate
    ```
 
-2. Install dependencies:
+2. Install dependencies directly:
    ```bash
-   pip install -r requirements.txt
+   pip install fastapi[all] uvicorn pytest httpx
    ```
 
 ## Running the Server
